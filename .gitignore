@@ -1,4 +1,7 @@
-node_modules/
-.env
-dist/
+# Ignorar dependencias de cualquier carpeta
+**/node_modules/
+# Ignorar archivos de entorno
+**/.env
+# Ignorar archivos del sistema
 .DS_Store
+Thumbs.db
